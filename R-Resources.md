@@ -7,7 +7,7 @@
 * [Efficient R Programming](https://csgillespie.github.io/efficientR)
 
 ## Version Control
-* http://happygitwithr.com/
+* [Happy Git - Jenny Bryan](http://happygitwithr.com/)
 
 ## Visualisations
 
