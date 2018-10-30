@@ -11,3 +11,6 @@
 
 ## Visualisations
 
+
+## Handling Strings
+* Handling Strings with R (https://www.gastonsanchez.com/r4strings/)
